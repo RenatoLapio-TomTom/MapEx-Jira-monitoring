@@ -1,126 +1,126 @@
 {
-  "week": "2026-W44",
-  "date": "2026-10-31",
+  "week": "2026-W46",
+  "date": "2026-11-09",
   "workgroups": {
     "LE - Africa": {
-      "backlog": 6,
-      "open": 4,
-      "created": 3,
-      "started": 4,
-      "closed": 7,
-      "net_flow": -4
+      "backlog": 5,
+      "open": 5,
+      "created": 0,
+      "started": 0,
+      "closed": 1,
+      "net_flow": -1
     },
     "LE - Canada and USA": {
-      "backlog": 8,
-      "open": 74,
-      "created": 7,
-      "started": 6,
-      "closed": 19,
-      "net_flow": -12
+      "backlog": 7,
+      "open": 99,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
     },
     "LE - Eastern Europe and Central Asia": {
-      "backlog": 18,
-      "open": 4,
-      "created": 12,
-      "started": 15,
-      "closed": 19,
-      "net_flow": -7
+      "backlog": 8,
+      "open": 10,
+      "created": 0,
+      "started": 0,
+      "closed": 3,
+      "net_flow": -3
     },
     "LE - Mexico and Latin America": {
-      "backlog": 2,
+      "backlog": 0,
       "open": 4,
-      "created": 9,
-      "started": 14,
-      "closed": 9,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
       "net_flow": 0
     },
     "LE - North and Central Europe": {
-      "backlog": 17,
-      "open": 183,
-      "created": 17,
-      "started": 25,
-      "closed": 37,
-      "net_flow": -20
-    },
-    "LE - Northeast Asia": {
-      "backlog": 28,
-      "open": 3,
-      "created": 15,
-      "started": 7,
-      "closed": 16,
-      "net_flow": -1
-    },
-    "LE - South Asia and Middle East": {
-      "backlog": 14,
-      "open": 19,
-      "created": 4,
-      "started": 8,
-      "closed": 19,
-      "net_flow": -15
-    },
-    "LE - South West Europe": {
-      "backlog": 29,
-      "open": 6,
-      "created": 17,
-      "started": 20,
-      "closed": 23,
-      "net_flow": -6
-    },
-    "LE - Southeast Asia and Oceania": {
-      "backlog": 5,
-      "open": 9,
-      "created": 3,
-      "started": 2,
-      "closed": 13,
-      "net_flow": -10
-    },
-    "Map Experts Gent": {
-      "backlog": 15,
-      "open": 32,
-      "created": 1,
-      "started": 1,
-      "closed": 15,
-      "net_flow": -14
-    },
-    "Map Experts Internal": {
-      "backlog": 36,
-      "open": 9,
-      "created": 36,
-      "started": 4,
-      "closed": 18,
-      "net_flow": 18
-    },
-    "Map Experts Lebanon": {
-      "backlog": 82,
-      "open": 167,
-      "created": 2,
-      "started": 0,
-      "closed": 29,
-      "net_flow": -27
-    },
-    "Map Experts Lodz": {
-      "backlog": 7,
-      "open": 29,
+      "backlog": 11,
+      "open": 35,
       "created": 0,
       "started": 1,
       "closed": 6,
       "net_flow": -6
     },
-    "Map Experts Pune": {
-      "backlog": 42,
-      "open": 18,
+    "LE - Northeast Asia": {
+      "backlog": 19,
+      "open": 3,
+      "created": 0,
+      "started": 7,
+      "closed": 5,
+      "net_flow": -5
+    },
+    "LE - South Asia and Middle East": {
+      "backlog": 7,
+      "open": 4,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
+    },
+    "LE - South West Europe": {
+      "backlog": 32,
+      "open": 5,
       "created": 0,
       "started": 2,
-      "closed": 4,
-      "net_flow": -4
+      "closed": 1,
+      "net_flow": -1
+    },
+    "LE - Southeast Asia and Oceania": {
+      "backlog": 4,
+      "open": 5,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
+    },
+    "Map Experts Gent": {
+      "backlog": 13,
+      "open": 32,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
+    },
+    "Map Experts Internal": {
+      "backlog": 33,
+      "open": 10,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
+    },
+    "Map Experts Lebanon": {
+      "backlog": 36,
+      "open": 168,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
+    },
+    "Map Experts Lodz": {
+      "backlog": 7,
+      "open": 29,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
+    },
+    "Map Experts Pune": {
+      "backlog": 41,
+      "open": 19,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
     },
     "Unassigned": {
-      "backlog": 19,
-      "open": 19,
-      "created": 1,
-      "started": 1,
-      "closed": 2,
-      "net_flow": -1
+      "backlog": 16,
+      "open": 18,
+      "created": 0,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 0
     }
   }
 }
