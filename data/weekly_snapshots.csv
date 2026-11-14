@@ -280,3 +280,5 @@ week,date,workgroup,backlog,open,created,started,closed,net_flow
 2026-W46,2026-11-09,Map Experts Lodz,7,29,0,0,0,0
 2026-W46,2026-11-09,Map Experts Pune,41,19,0,0,0,0
 2026-W46,2026-11-09,Unassigned,16,18,0,0,0,0
+2026-W46,2026-11-14,Map Experts LCC,0,0,0,0,1,-1
+2026-W46,2026-11-14,Sourcing Ops,0,1,1,1,0,1

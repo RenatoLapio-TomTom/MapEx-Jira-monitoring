@@ -1,126 +1,142 @@
 {
   "week": "2026-W46",
-  "date": "2026-11-09",
+  "date": "2026-11-14",
   "workgroups": {
     "LE - Africa": {
-      "backlog": 5,
+      "backlog": 7,
       "open": 5,
-      "created": 0,
-      "started": 0,
-      "closed": 1,
-      "net_flow": -1
+      "created": 4,
+      "started": 2,
+      "closed": 3,
+      "net_flow": 1
     },
     "LE - Canada and USA": {
-      "backlog": 7,
-      "open": 99,
-      "created": 0,
-      "started": 0,
-      "closed": 0,
-      "net_flow": 0
+      "backlog": 8,
+      "open": 96,
+      "created": 10,
+      "started": 9,
+      "closed": 13,
+      "net_flow": -3
     },
     "LE - Eastern Europe and Central Asia": {
+      "backlog": 25,
+      "open": 12,
+      "created": 22,
+      "started": 4,
+      "closed": 9,
+      "net_flow": 13
+    },
+    "LE - Mexico and Latin America": {
+      "backlog": 0,
+      "open": 4,
+      "created": 6,
+      "started": 6,
+      "closed": 9,
+      "net_flow": -3
+    },
+    "LE - North and Central Europe": {
+      "backlog": 21,
+      "open": 37,
+      "created": 27,
+      "started": 17,
+      "closed": 21,
+      "net_flow": 6
+    },
+    "LE - Northeast Asia": {
+      "backlog": 21,
+      "open": 4,
+      "created": 16,
+      "started": 20,
+      "closed": 20,
+      "net_flow": -4
+    },
+    "LE - South Asia and Middle East": {
+      "backlog": 11,
+      "open": 5,
+      "created": 6,
+      "started": 2,
+      "closed": 4,
+      "net_flow": 2
+    },
+    "LE - South West Europe": {
+      "backlog": 40,
+      "open": 8,
+      "created": 21,
+      "started": 12,
+      "closed": 12,
+      "net_flow": 9
+    },
+    "LE - Southeast Asia and Oceania": {
       "backlog": 8,
-      "open": 10,
+      "open": 4,
+      "created": 7,
+      "started": 3,
+      "closed": 7,
+      "net_flow": 0
+    },
+    "Map Experts Gent": {
+      "backlog": 13,
+      "open": 29,
       "created": 0,
       "started": 0,
       "closed": 3,
       "net_flow": -3
     },
-    "LE - Mexico and Latin America": {
+    "Map Experts Internal": {
+      "backlog": 35,
+      "open": 10,
+      "created": 2,
+      "started": 0,
+      "closed": 0,
+      "net_flow": 2
+    },
+    "Map Experts LCC": {
       "backlog": 0,
-      "open": 4,
+      "open": 0,
       "created": 0,
       "started": 0,
-      "closed": 0,
-      "net_flow": 0
-    },
-    "LE - North and Central Europe": {
-      "backlog": 11,
-      "open": 35,
-      "created": 0,
-      "started": 1,
-      "closed": 6,
-      "net_flow": -6
-    },
-    "LE - Northeast Asia": {
-      "backlog": 19,
-      "open": 3,
-      "created": 0,
-      "started": 7,
-      "closed": 5,
-      "net_flow": -5
-    },
-    "LE - South Asia and Middle East": {
-      "backlog": 7,
-      "open": 4,
-      "created": 0,
-      "started": 0,
-      "closed": 0,
-      "net_flow": 0
-    },
-    "LE - South West Europe": {
-      "backlog": 32,
-      "open": 5,
-      "created": 0,
-      "started": 2,
       "closed": 1,
       "net_flow": -1
     },
-    "LE - Southeast Asia and Oceania": {
-      "backlog": 4,
-      "open": 5,
-      "created": 0,
-      "started": 0,
-      "closed": 0,
-      "net_flow": 0
-    },
-    "Map Experts Gent": {
-      "backlog": 13,
-      "open": 32,
-      "created": 0,
-      "started": 0,
-      "closed": 0,
-      "net_flow": 0
-    },
-    "Map Experts Internal": {
-      "backlog": 33,
-      "open": 10,
-      "created": 0,
-      "started": 0,
-      "closed": 0,
-      "net_flow": 0
-    },
     "Map Experts Lebanon": {
-      "backlog": 36,
-      "open": 168,
+      "backlog": 30,
+      "open": 145,
       "created": 0,
-      "started": 0,
-      "closed": 0,
-      "net_flow": 0
+      "started": 1,
+      "closed": 28,
+      "net_flow": -28
     },
     "Map Experts Lodz": {
       "backlog": 7,
-      "open": 29,
+      "open": 7,
       "created": 0,
       "started": 0,
       "closed": 0,
       "net_flow": 0
     },
     "Map Experts Pune": {
-      "backlog": 41,
+      "backlog": 40,
       "open": 19,
       "created": 0,
-      "started": 0,
+      "started": 1,
       "closed": 0,
       "net_flow": 0
     },
-    "Unassigned": {
-      "backlog": 16,
-      "open": 18,
-      "created": 0,
-      "started": 0,
+    "Sourcing Ops": {
+      "backlog": 0,
+      "open": 1,
+      "created": 1,
+      "started": 1,
       "closed": 0,
-      "net_flow": 0
+      "net_flow": 1
+    },
+    "Unassigned": {
+      "backlog": 17,
+      "open": 16,
+      "created": 1,
+      "started": 0,
+      "closed": 4,
+      "net_flow": -3
     }
   }
 }
